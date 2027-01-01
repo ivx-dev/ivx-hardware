@@ -14,6 +14,5 @@ HW012,Cooling assembly,1,Pending,,Heatsink and fan envelope
 HW013,RF antennas,,Pending,,FM and wireless as required
 HW014,Cables and harnesses,,Pending,,HDMI USB power and gateway
 HW015,Enclosure and acoustic gaskets,,Pending,,Two modules and mounting hardware
-HW016,TI AWR1843BOOST 77 GHz mmWave radar evaluation board,1,Existing,,Seen on a photo (PROC055 rev C; antennas on the board; own 5 V input). Prototype only; a newer smaller and cheaper part may replace it
+HW016,TI AWR1843BOOST 77 GHz mmWave radar evaluation board,1,Existing,,PROC055 rev C; antennas on the board; own 5 V input. The prototype's radar; a newer smaller and cheaper part may replace it
 HW017,12 V USB-C power supply 50 W,1,Existing,,For the Q6A the panel and the dials (about 44 W at most)
-HW018,TI AWR6843AOP 60 GHz mmWave radar board (antennas in the chip),1,To confirm,,Named by the owner; the board on the photo is HW016
