@@ -1,0 +1,2 @@
+# Mechanical integration
+Fusion 360 assembly planned; no native Fusion or verified STEP/STL files supplied yet. Import manufacturer STEP, instantiate rotary twice, measure actual PCB revisions and add connector/cable, cooling and acoustic clearance envelopes. Maintain separate upper/lower assemblies. Record source URL, revision, license and checksum for imported CAD. Original concept is not dimensioned manufacturing geometry.
