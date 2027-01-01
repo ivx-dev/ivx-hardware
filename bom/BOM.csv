@@ -1,0 +1,16 @@
+id,component,quantity,status,cost_eur_total,notes
+HW001,Waveshare 7.9 HDMI capacitive LCD 1280x400,1,Ordered,112.36,Historical order cost
+HW002,Elecrow CrowPanel 1.28 ESP32 rotary HMI,2,Ordered,89.74,Historical total for two
+HW003,Radxa Dragon Q6A QCS6490 8GB,1,Ordered,178.27,Historical order cost
+HW004,Seeed Studio ReSpeaker USB 4-mic array XVF3800 candidate,1,Selected,,Exact SKU and purchase status to confirm; replaces Sipeed
+HW005,RTL-SDR USB receiver,1,Proposed,,V4 candidate; historical estimate 30-45 EUR
+HW006,FlexRay gateway,1,Existing,,Exact board and host interface pending
+HW007,USB-C 15W 3A 18650 UPS module,1,Selected,,Exact revision and suitability pending
+HW008,18650 cells,,Pending,,Configuration and protection pending
+HW009,Protected automotive DC/DC converter,1,Pending,,Sizing pending
+HW010,USB hub,1,Conditional,,If required
+HW011,Audio DAC/amplifier,1,Pending,,Or existing vehicle audio interface
+HW012,Cooling assembly,1,Pending,,Heatsink and fan envelope
+HW013,RF antennas,,Pending,,FM and wireless as required
+HW014,Cables and harnesses,,Pending,,HDMI USB power and gateway
+HW015,Enclosure and acoustic gaskets,,Pending,,Two modules and mounting hardware
