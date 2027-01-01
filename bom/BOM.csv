@@ -8,9 +8,11 @@ HW006,FlexRay gateway,1,Existing,,Exact board and host interface pending
 HW007,USB-C 15W 3A 18650 UPS module,1,Selected,,Exact revision and suitability pending
 HW008,18650 cells,,Pending,,Configuration and protection pending
 HW009,Protected automotive DC/DC converter,1,Pending,,Sizing pending
-HW010,USB hub,1,Conditional,,If required
+HW010,USB hub with its own supply,1,Existing,,For the dials the microphone and the radar
 HW011,Audio DAC/amplifier,1,Pending,,Or existing vehicle audio interface
 HW012,Cooling assembly,1,Pending,,Heatsink and fan envelope
 HW013,RF antennas,,Pending,,FM and wireless as required
 HW014,Cables and harnesses,,Pending,,HDMI USB power and gateway
 HW015,Enclosure and acoustic gaskets,,Pending,,Two modules and mounting hardware
+HW016,TI AWR6843 60 GHz mmWave radar evaluation board,1,Existing,,Prototype only; a newer smaller and cheaper part may replace it. Variant (ISK or AOP) to confirm
+HW017,12 V USB-C power supply,1,Existing,,For the Q6A; rating to confirm (24 W or more)
