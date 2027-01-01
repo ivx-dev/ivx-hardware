@@ -1,0 +1,2 @@
+# Electrical integration
+LCD: HDMI + USB touch. Rotary transport TBD. Microphone: USB audio, validate channels and AEC. SDR: USB + antenna. FlexRay gateway: host transport TBD. Power: protected vehicle DC supply; characterize cranking, transients, peak demand, thermal behavior and shutdown. UPS is a bench candidate only until battery protection, charging, load capacity and vehicle suitability are verified. No schematic or harness pinout supplied yet.
