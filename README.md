@@ -1,20 +1,11 @@
-# ivx-hardware
+# IVX Hardware
+Prototype cockpit hardware repository. Baseline: Device Design v0.3, amended by subsequent owner discussion (2027-01-01). Not a production release.
 
-Printable parts of the IVX infotainment enclosure.
+- [BOM](bom/BOM.csv)
+- [Hardware and CAD references](references/hardware.md)
+- [Current design](design/current.md)
+- [Mechanical integration](mechanical/README.md)
+- [Electrical integration](electrical/README.md)
+- [Qualification](validation/README.md)
 
-## Enclosure
-
-`enclosure/stl/`, exported 2026-12-23, in millimetres. The files are in assembly
-orientation: lay each part flat before slicing.
-
-| File | Quantity |
-|---|---|
-| `Front_panel.stl` | 1 |
-| `Back_panel.stl` | 1 |
-| `Mic_box_lid.stl` | 1 |
-| `Knob_collar_print_2x.stl` | 2 |
-| `Accent_strip.stl` | 1 |
-
-Status: prototype, not yet checked against the real hardware. The UPS dimensions
-are estimates, and the radar depth, HDMI plug, speaker plug and knob display
-orientation still need checking.
+Software architecture remains in ivx-dev/ivx-docs. Third-party CAD is referenced rather than redistributed until licensing and revisions are checked. Repository license is not yet selected. Original v0.3 DOCX archive pending binary upload.
